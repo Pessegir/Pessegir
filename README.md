@@ -30,5 +30,13 @@ with behaviour, eye tracking, EEG/MEG and computational models.
 |---|---|
 | [gaze-cursor-demo](https://github.com/Pessegir/gaze-cursor-demo) | Shows images and videos with the viewer's gaze drawn live on top (EyeLink, or the mouse when no tracker is attached) |
 | [r-tutorial-mixed-models](https://github.com/Pessegir/r-tutorial-mixed-models) | A seven-part R course, from vectors to mixed models, built on a realistic simulated experiment |
+| [pspss](https://github.com/Pessegir/pspss) | *Probably Significant Statistical Software*: a satirical browser puzzle game about p-hacking and the replication crisis, built on real statistics (t-tests, mixed models, Bayes factors). [Play it](https://pessegir.github.io/pspss/) |
 
-**Tools:** MATLAB · Psychtoolbox · EyeLink · R (lme4, brms) · Python (PyTorch, NumPy)
+### Other projects
+| repository | what it is |
+|---|---|
+| [ratbrainpreprocessing](https://github.com/Pessegir/ratbrainpreprocessing) | Wiki of preprocessing steps for rat brain MRI |
+| [AnimalScanPipeline](https://github.com/Pessegir/AnimalScanPipeline) | Procedure document for animal MRI scanning |
+| [Ling360-Lexichat](https://github.com/Pessegir/Ling360-Lexichat) | LEXI-CHAT: a Turkish word-guessing game with a conversational host, using NLP and GPT-3.5 (course project, fork) |
+
+**Tools:** MATLAB · Psychtoolbox · EyeLink · R (lme4, brms) · Python (PyTorch, NumPy) · JavaScript
