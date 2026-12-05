@@ -35,7 +35,7 @@ with behaviour, eye tracking, EEG/MEG and computational models.
 ### Other projects
 | repository | what it is |
 |---|---|
-| [ratbrainpreprocessing](https://github.com/Pessegir/ratbrainpreprocessing) | Wiki of preprocessing steps for rat brain MRI |
+| [ratbrainpreprocessing](https://github.com/Pessegir/ratbrainpreprocessing) | Guide to rat brain MRI preprocessing in 3D Slicer, from orientation correction to segmentation (work in progress) |
 | [AnimalScanPipeline](https://github.com/Pessegir/AnimalScanPipeline) | Step-by-step operating guide for preclinical (rat) MRI scanning, from coil setup to NIfTI export |
 | [Ling360-Lexichat](https://github.com/Pessegir/Ling360-Lexichat) | LEXI-CHAT: a Turkish word-guessing game with a conversational host, using NLP and GPT-3.5 (course project, fork) |
 
